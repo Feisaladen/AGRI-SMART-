@@ -13,3 +13,5 @@ coverage/
 
 .qodo/
 .sixth/
+.env
+.env

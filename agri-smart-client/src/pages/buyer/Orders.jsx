@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react'
-import { useUser } from '@clerk/clerk-react'
+import { useUser } from '@clerk/react'
 import { useNavigate } from 'react-router-dom'
 import axios from '../../api/axios'
 import BuyerSidebar from '../../components/BuyerSidebar'

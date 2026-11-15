@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import { useClerk, useUser } from '@clerk/clerk-react'
+import { useClerk, useUser } from '@clerk/react'
 import { useNavigate, useLocation } from 'react-router-dom'
 import { Box, Chevron, Home, LogOut, Plus, Sparkles, Store, Wallet } from './Icons'
 

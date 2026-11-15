@@ -2,11 +2,15 @@ services:
   server:
     build: ./AGRI-smart-server
     env_file: ./AGRI-smart-server/.env
+    dns:
+      - 8.8.8.8
+      - 1.1.1.1
     restart: unless-stopped
 
   client:
     build:
       context: ./agri-smart-client
+      network: host
       args:
         VITE_CLERK_PUBLISHABLE_KEY: ${VITE_CLERK_PUBLISHABLE_KEY}
         VITE_API_URL: ""

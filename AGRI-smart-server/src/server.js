@@ -1,4 +1,6 @@
- require('dns').setServers(['8.8.8.8', '1.1.1.1'])
+ if (process.env.DNS_servers) {
+    require('dns').setServers(process.env.DNS_servers.split(','))
+ }
 const express = require('express')
 const cors = require('cors')
 const mongoose = require('mongoose')

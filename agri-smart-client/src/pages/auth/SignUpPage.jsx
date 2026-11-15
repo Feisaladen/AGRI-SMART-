@@ -1,4 +1,4 @@
-import { SignUp } from '@clerk/clerk-react'
+import { SignUp } from '@clerk/react'
 import { useNavigate } from 'react-router-dom'
 import backgroundImage from '../../../buyer/backgroundimage.jpg'
 

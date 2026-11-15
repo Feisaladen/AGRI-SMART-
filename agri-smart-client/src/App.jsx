@@ -1,4 +1,4 @@
-import { useUser } from '@clerk/clerk-react'
+import { useUser } from '@clerk/react'
 import { BrowserRouter, Routes, Route, Navigate } from 'react-router-dom'
 import { useAppUser } from '../context/usercontext'
 import SignInPage from './pages/auth/SignInPage'

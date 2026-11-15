@@ -1,5 +1,5 @@
 import { useNavigate } from 'react-router-dom'
-import { useUser } from '@clerk/clerk-react'
+import { useUser } from '@clerk/react'
 import { useEffect } from 'react'
 import backgroundImage from '../../buyer/backgroundimage.jpg'
 
