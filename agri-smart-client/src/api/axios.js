@@ -1,5 +1,7 @@
 import axios from 'axios'
-const instances = axios.create({
-    baseURL: 'https://agri-smart-4itq.onrender.com'
+
+const instance = axios.create({
+  baseURL: import.meta.env.VITE_API_URL ?? '',
 })
-export default instances 
+
+export default instance
