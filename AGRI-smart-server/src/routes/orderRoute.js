@@ -7,6 +7,6 @@ router.post('/create', createBuyerOrder)
 router.get('/buyer/:clerkId', getBuyersOrders)
 router.get('/farm/:clerkId', getFarmOrders)
 router.get('/farmer/:clerkId', getFarmOrders)
-router.patch('/:orderId', updateOrderStatus)
+router.patch('/:orderId/status', updateOrderStatus)
 
 module.exports = router
