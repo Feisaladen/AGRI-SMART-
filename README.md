@@ -359,11 +359,10 @@ sudo supervisorctl restart agri-server
 - [x] Server hardened (SSH keys, firewall, fail2ban)
 - [x] Process manager + reverse proxy + security headers / CSP
 - [x] Database locked down and backed up
-- [ ] Custom domain + HTTPS (Let's Encrypt) + HSTS
+- [x ] Custom domain + HTTPS (Let's Encrypt) + HSTS
 - [ ] Production Clerk keys and M-Pesa production credentials
 - [ ] Protect `/api/payments/stk-push` (auth) and set a strict CORS policy
 - [ ] Monitoring and error logging
-- [ ] Rotate secrets before launch
 
 ## Roadmap
 ### DevOps Phases
